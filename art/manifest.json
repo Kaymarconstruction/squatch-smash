@@ -1,0 +1,375 @@
+{
+  "game": "Squatch Smash",
+  "version": "1.0.0",
+  "date": "2026-12-18",
+  "brand": "Chipee Originals",
+  "target": {
+    "device": "WT32-SC01 Plus",
+    "resolution": {
+      "width": 480,
+      "height": 320
+    },
+    "colorFormat": "RGB565",
+    "paletteFile": "palette.json",
+    "paletteColors": 34
+  },
+  "sprites": {
+    "title_logo": {
+      "file": "title_logo.png",
+      "width": 320,
+      "height": 96,
+      "frames": 1,
+      "anchor": {
+        "x": 160,
+        "y": 48
+      }
+    },
+    "squatch_hero": {
+      "file": "squatch_hero.png",
+      "width": 384,
+      "height": 48,
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "frames": 8,
+      "anchor": {
+        "x": 24,
+        "y": 47
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 4,
+          "loop": true
+        },
+        "climb": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "smash_windup": {
+          "frames": [
+            4
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "smash_hit": {
+          "frames": [
+            5
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "roar_win": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "hurt": {
+          "frames": [
+            7
+          ],
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    "enemy_drone_cop": {
+      "file": "enemy_drone_cop.png",
+      "width": 128,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frames": 4,
+      "anchor": {
+        "x": 16,
+        "y": 16
+      },
+      "animations": {
+        "patrol": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    "enemy_fixer_bot": {
+      "file": "enemy_fixer_bot.png",
+      "width": 128,
+      "height": 32,
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "frames": 4,
+      "anchor": {
+        "x": 16,
+        "y": 16
+      },
+      "animations": {
+        "repair": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    "enemy_falling_hazard": {
+      "file": "enemy_falling_hazard.png",
+      "width": 96,
+      "height": 24,
+      "frameWidth": 24,
+      "frameHeight": 24,
+      "frames": 4,
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "variants": [
+        "neon_cactus_pot",
+        "buzzing_ac_unit",
+        "acid_plasma_barrel",
+        "steel_ibeam"
+      ]
+    },
+    "pickups": {
+      "file": "pickups.png",
+      "width": 96,
+      "height": 24,
+      "frameWidth": 24,
+      "frameHeight": 24,
+      "frames": 4,
+      "anchor": {
+        "x": 12,
+        "y": 12
+      },
+      "variants": [
+        "mega_rage_fist",
+        "neon_pizza_slice",
+        "slime_shield",
+        "1up_squatch_beanie"
+      ]
+    },
+    "smash_fx": {
+      "file": "smash_fx.png",
+      "width": 128,
+      "height": 64,
+      "cellWidth": 16,
+      "cellHeight": 16,
+      "cols": 8,
+      "rows": 4,
+      "regions": {
+        "shockwave_burst": {
+          "row": 0,
+          "cols": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 14
+        },
+        "glass_brick_debris": {
+          "row": 0,
+          "cols": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "fps": 12
+        },
+        "slime_splat": {
+          "row": 1,
+          "cols": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "spotlight_cone": {
+          "row": 1,
+          "cols": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "dust_cloud": {
+          "row": 2,
+          "cols": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 10
+        },
+        "impact_sparks": {
+          "row": 2,
+          "cols": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "fps": 14
+        },
+        "pop_smash": {
+          "x": 0,
+          "y": 48,
+          "w": 32,
+          "h": 16
+        },
+        "pop_250": {
+          "x": 32,
+          "y": 48,
+          "w": 32,
+          "h": 16
+        },
+        "pop_500": {
+          "x": 64,
+          "y": 48,
+          "w": 32,
+          "h": 16
+        },
+        "pop_x3": {
+          "x": 96,
+          "y": 48,
+          "w": 16,
+          "h": 16
+        },
+        "pop_rage": {
+          "x": 112,
+          "y": 48,
+          "w": 16,
+          "h": 16
+        }
+      }
+    }
+  },
+  "tileset": {
+    "file": "tower_tileset.png",
+    "width": 160,
+    "height": 96,
+    "tileWidth": 16,
+    "tileHeight": 16,
+    "cols": 10,
+    "rows": 6,
+    "totalTiles": 60
+  },
+  "parallax": [
+    {
+      "id": "sky",
+      "file": "bg_smash_layer0_sky.png",
+      "width": 480,
+      "height": 320,
+      "opaque": true,
+      "scrollFactorX": 0.08,
+      "seamlessX": true
+    },
+    {
+      "id": "city",
+      "file": "bg_smash_layer1_city.png",
+      "width": 480,
+      "height": 320,
+      "opaque": false,
+      "scrollFactorX": 0.25,
+      "seamlessX": true
+    },
+    {
+      "id": "searchlights",
+      "file": "bg_smash_layer2_searchlights.png",
+      "width": 480,
+      "height": 320,
+      "opaque": false,
+      "scrollFactorX": 0.45,
+      "seamlessX": true
+    }
+  ],
+  "hud": {
+    "file": "hud_ui.png",
+    "width": 192,
+    "height": 64,
+    "regions": {
+      "life_beanie": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "heart_full": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "heart_half": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "heart_empty": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "tower_flag": {
+        "x": 64,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "rage_bar": {
+        "x": 88,
+        "y": 2,
+        "w": 96,
+        "h": 12
+      },
+      "destruction_bar": {
+        "x": 88,
+        "y": 18,
+        "w": 96,
+        "h": 12
+      },
+      "digits_white": {
+        "x": 4,
+        "y": 42,
+        "glyphW": 12,
+        "glyphH": 9,
+        "chars": "0123456789%:+x!"
+      },
+      "digits_gold": {
+        "x": 4,
+        "y": 53,
+        "glyphW": 12,
+        "glyphH": 9,
+        "chars": "0123456789%:+x!"
+      }
+    }
+  },
+  "previews": {
+    "ingame_2x": "squatch_smash_v1_preview.png",
+    "sheets_2x": "squatch_smash_v1_sheets.png"
+  }
+}

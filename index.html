@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><rect width=%2216%22 height=%2216%22 fill=%22%23080410%22/><rect x=%223%22 y=%224%22 width=%2210%22 height=%229%22 fill=%22%23d68a42%22/><rect x=%225%22 y=%222%22 width=%226%22 height=%223%22 fill=%22%23ff2cb5%22/></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Squatch Smash — Chipee Originals</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <div id="bezel">
+    <div class="bz-top">
+      <span class="bz-brand">chipee.</span>
+      <span class="bz-drips"></span>
+      <span class="bz-model">SQUATCH SMASH · HANDHELD</span>
+    </div>
+    <div class="bz-mid">
+      <div class="bz-left">
+        <div class="dpad">
+          <div class="dbtn up" data-btn="up">&#9650;</div>
+          <div class="dbtn down" data-btn="down">&#9660;</div>
+          <div class="dbtn left" data-btn="left">&#9664;</div>
+          <div class="dbtn right" data-btn="right">&#9654;</div>
+          <div class="dcenter"></div>
+        </div>
+        <div class="bz-label">MOVE · &#9650; CLIMB/JUMP</div>
+      </div>
+      <div class="screen-wrap" id="stageWrap">
+        <canvas id="view" width="480" height="320"></canvas>
+      </div>
+      <div class="bz-right">
+        <div class="face">
+          <div class="fbtn b" data-btn="roar"><span>B</span></div>
+          <div class="fbtn a" data-btn="smash"><span>A</span></div>
+        </div>
+        <div class="bz-label"><b class="bl">B</b> ROAR · <b class="al">A</b> SMASH</div>
+      </div>
+    </div>
+    <div class="bz-bottom">
+      <div class="pill" data-btn="select">SELECT</div>
+      <div class="pill" data-btn="start">START</div>
+      <div class="speaker"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="pill small" data-btn="mute">MUTE</div>
+      <div class="pill small" data-btn="bezel">BEZEL</div>
+      <div class="pill small" data-btn="screen">SCREEN</div>
+    </div>
+  </div>
+  <div id="touch">
+    <div class="tpad">
+      <div class="tbtn tu" data-btn="up">&#9650;</div>
+      <div class="tbtn td" data-btn="down">&#9660;</div>
+      <div class="tbtn tl" data-btn="left">&#9664;</div>
+      <div class="tbtn tr" data-btn="right">&#9654;</div>
+    </div>
+    <div class="tact">
+      <div class="tbtn smash" data-btn="smash">SMASH</div>
+      <div class="tbtn roar" data-btn="roar">ROAR</div>
+    </div>
+  </div>
+  <div id="bar">
+    <button id="bScreen" data-btn="screen">SCREEN: 480&times;320</button>
+    <button id="bBezel" data-btn="bezel">BEZEL</button>
+    <button id="bMute" data-btn="mute">SOUND: ON</button>
+    <button id="bMusic" data-btn="music">MUSIC: ON</button>
+    <button id="bExit">EXIT</button>
+    <span class="hint">&larr;&rarr;&uarr;&darr;/WASD move &amp; climb &middot; SPACE/Z smash &middot; X roar &middot; tap smash &middot; drag move &middot; P pause &middot; M mute &middot; B music &middot; V screen</span>
+  </div>
+</div>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>

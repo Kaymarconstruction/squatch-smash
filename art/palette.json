@@ -1,0 +1,489 @@
+{
+  "name": "Sk8 Spl@ Neon-on-True-Black (RGB565-exact)",
+  "version": "2026-12-18",
+  "colorCount": 34,
+  "colorFormat": "RGB565, bit-replicated expansion; every hex round-trips through RGB565 unchanged",
+  "transparentKey": {
+    "note": "RGBA alpha 0 marks transparent pixels; #000000 void is reserved for the opaque sky layer and should be treated as a colour key only where a sheet is stored without alpha",
+    "hex": "#000000",
+    "rgb565": "0x0000"
+  },
+  "colors": [
+    {
+      "index": 0,
+      "key": "K",
+      "name": "void",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "rgb565": "0x0000",
+      "rgb565_decimal": 0,
+      "role": "True-black blacklight background; sky layer fill; RGB565 colour key"
+    },
+    {
+      "index": 1,
+      "key": "I",
+      "name": "ink",
+      "hex": "#080410",
+      "rgb": [
+        8,
+        4,
+        16
+      ],
+      "rgb565": "0x0822",
+      "rgb565_decimal": 2082,
+      "role": "1px outlines, deep interior lines"
+    },
+    {
+      "index": 2,
+      "key": "N0",
+      "name": "night_deep",
+      "hex": "#100821",
+      "rgb": [
+        16,
+        8,
+        33
+      ],
+      "rgb565": "0x1044",
+      "rgb565_decimal": 4164,
+      "role": "Darkest sky/nebula wisp, distant shadow"
+    },
+    {
+      "index": 3,
+      "key": "N1",
+      "name": "night_violet",
+      "hex": "#21104A",
+      "rgb": [
+        33,
+        16,
+        74
+      ],
+      "rgb565": "0x2089",
+      "rgb565_decimal": 8329,
+      "role": "Nebula wisp mid, far skyline silhouette"
+    },
+    {
+      "index": 4,
+      "key": "U0",
+      "name": "uv_deep",
+      "hex": "#39107B",
+      "rgb": [
+        57,
+        16,
+        123
+      ],
+      "rgb565": "0x388F",
+      "rgb565_decimal": 14479,
+      "role": "Shadow side of purple; mid skyline; shroom stem shade"
+    },
+    {
+      "index": 5,
+      "key": "U1",
+      "name": "uv_purple",
+      "hex": "#6B1CD6",
+      "rgb": [
+        107,
+        28,
+        214
+      ],
+      "rgb565": "0x68FA",
+      "rgb565_decimal": 26874,
+      "role": "Ultraviolet purple base: mushrooms, planets, beanie purple"
+    },
+    {
+      "index": 6,
+      "key": "U2",
+      "name": "uv_bright",
+      "hex": "#9C4DFF",
+      "rgb": [
+        156,
+        77,
+        255
+      ],
+      "rgb565": "0x9A7F",
+      "rgb565_decimal": 39551,
+      "role": "Purple highlight / glow"
+    },
+    {
+      "index": 7,
+      "key": "M0",
+      "name": "magenta_deep",
+      "hex": "#8C085A",
+      "rgb": [
+        140,
+        8,
+        90
+      ],
+      "rgb565": "0x884B",
+      "rgb565_decimal": 34891,
+      "role": "Magenta shadow"
+    },
+    {
+      "index": 8,
+      "key": "M1",
+      "name": "hot_magenta",
+      "hex": "#FF2CB5",
+      "rgb": [
+        255,
+        44,
+        181
+      ],
+      "rgb565": "0xF976",
+      "rgb565_decimal": 63862,
+      "role": "Hot magenta neon: drips, windows, logo"
+    },
+    {
+      "index": 9,
+      "key": "M2",
+      "name": "magenta_light",
+      "hex": "#FF79DE",
+      "rgb": [
+        255,
+        121,
+        222
+      ],
+      "rgb565": "0xFBDB",
+      "rgb565_decimal": 64475,
+      "role": "Magenta highlight / rainbow drip"
+    },
+    {
+      "index": 10,
+      "key": "O0",
+      "name": "orange_deep",
+      "hex": "#AD3800",
+      "rgb": [
+        173,
+        56,
+        0
+      ],
+      "rgb565": "0xA9C0",
+      "rgb565_decimal": 43456,
+      "role": "Orange shadow; traffic cone shade"
+    },
+    {
+      "index": 11,
+      "key": "O1",
+      "name": "tangerine",
+      "hex": "#FF7918",
+      "rgb": [
+        255,
+        121,
+        24
+      ],
+      "rgb565": "0xFBC3",
+      "rgb565_decimal": 64451,
+      "role": "Tangerine neon: traffic cone, drips, board deck"
+    },
+    {
+      "index": 12,
+      "key": "O2",
+      "name": "orange_light",
+      "hex": "#FFB242",
+      "rgb": [
+        255,
+        178,
+        66
+      ],
+      "rgb565": "0xFD88",
+      "rgb565_decimal": 64904,
+      "role": "Orange highlight / rainbow drip"
+    },
+    {
+      "index": 13,
+      "key": "L0",
+      "name": "lime_deep",
+      "hex": "#297900",
+      "rgb": [
+        41,
+        121,
+        0
+      ],
+      "rgb565": "0x2BC0",
+      "rgb565_decimal": 11200,
+      "role": "Lime shadow; slime puddle base"
+    },
+    {
+      "index": 14,
+      "key": "L1",
+      "name": "acid_lime",
+      "hex": "#8CFF18",
+      "rgb": [
+        140,
+        255,
+        24
+      ],
+      "rgb565": "0x8FE3",
+      "rgb565_decimal": 36835,
+      "role": "Acid lime neon: slime, drips, splat"
+    },
+    {
+      "index": 15,
+      "key": "L2",
+      "name": "lime_glow",
+      "hex": "#CEFF6B",
+      "rgb": [
+        206,
+        255,
+        107
+      ],
+      "rgb565": "0xCFED",
+      "rgb565_decimal": 53229,
+      "role": "Glowing eye core; lime highlight"
+    },
+    {
+      "index": 16,
+      "key": "C0",
+      "name": "cyan_deep",
+      "hex": "#00698C",
+      "rgb": [
+        0,
+        105,
+        140
+      ],
+      "rgb565": "0x0351",
+      "rgb565_decimal": 849,
+      "role": "Cyan shadow"
+    },
+    {
+      "index": 17,
+      "key": "C1",
+      "name": "electric_cyan",
+      "hex": "#18E7FF",
+      "rgb": [
+        24,
+        231,
+        255
+      ],
+      "rgb565": "0x1F3F",
+      "rgb565_decimal": 7999,
+      "role": "Electric cyan neon: rails, windows, drips"
+    },
+    {
+      "index": 18,
+      "key": "C2",
+      "name": "cyan_glow",
+      "hex": "#9CF7FF",
+      "rgb": [
+        156,
+        247,
+        255
+      ],
+      "rgb565": "0x9FBF",
+      "rgb565_decimal": 40895,
+      "role": "Cyan highlight; star cores"
+    },
+    {
+      "index": 19,
+      "key": "Y",
+      "name": "yellow_gold",
+      "hex": "#FFEB39",
+      "rgb": [
+        255,
+        235,
+        57
+      ],
+      "rgb565": "0xFF47",
+      "rgb565_decimal": 65351,
+      "role": "Gold: 1UP star, checkpoint, ? block mark, beanie stripe"
+    },
+    {
+      "index": 20,
+      "key": "W",
+      "name": "bone",
+      "hex": "#F7F3E7",
+      "rgb": [
+        247,
+        243,
+        231
+      ],
+      "rgb565": "0xF79C",
+      "rgb565_decimal": 63388,
+      "role": "Skull white, moon, brightest highlights, HUD text"
+    },
+    {
+      "index": 21,
+      "key": "W0",
+      "name": "bone_shade",
+      "hex": "#BDBAAD",
+      "rgb": [
+        189,
+        186,
+        173
+      ],
+      "rgb565": "0xBDD5",
+      "rgb565_decimal": 48597,
+      "role": "Skull/bone shading, grey stars"
+    },
+    {
+      "index": 22,
+      "key": "F0",
+      "name": "fur_dark",
+      "hex": "#392010",
+      "rgb": [
+        57,
+        32,
+        16
+      ],
+      "rgb565": "0x3902",
+      "rgb565_decimal": 14594,
+      "role": "Squatch fur shadow"
+    },
+    {
+      "index": 23,
+      "key": "F1",
+      "name": "fur_brown",
+      "hex": "#7B4521",
+      "rgb": [
+        123,
+        69,
+        33
+      ],
+      "rgb565": "0x7A24",
+      "rgb565_decimal": 31268,
+      "role": "Squatch fur base"
+    },
+    {
+      "index": 24,
+      "key": "F2",
+      "name": "fur_mid",
+      "hex": "#AD6529",
+      "rgb": [
+        173,
+        101,
+        41
+      ],
+      "rgb565": "0xAB25",
+      "rgb565_decimal": 43813,
+      "role": "Squatch fur mid"
+    },
+    {
+      "index": 25,
+      "key": "F3",
+      "name": "fur_light",
+      "hex": "#D68A42",
+      "rgb": [
+        214,
+        138,
+        66
+      ],
+      "rgb565": "0xD448",
+      "rgb565_decimal": 54344,
+      "role": "Squatch fur highlight"
+    },
+    {
+      "index": 26,
+      "key": "G0",
+      "name": "face_dark",
+      "hex": "#292831",
+      "rgb": [
+        41,
+        40,
+        49
+      ],
+      "rgb565": "0x2946",
+      "rgb565_decimal": 10566,
+      "role": "Squatch face, dark hoodies, boombox body"
+    },
+    {
+      "index": 27,
+      "key": "A0",
+      "name": "alien_dark",
+      "hex": "#183829",
+      "rgb": [
+        24,
+        56,
+        41
+      ],
+      "rgb565": "0x19C5",
+      "rgb565_decimal": 6597,
+      "role": "Alien skin shadow / charcoal-green"
+    },
+    {
+      "index": 28,
+      "key": "A1",
+      "name": "alien_mid",
+      "hex": "#396942",
+      "rgb": [
+        57,
+        105,
+        66
+      ],
+      "rgb565": "0x3B48",
+      "rgb565_decimal": 15176,
+      "role": "Alien skin base"
+    },
+    {
+      "index": 29,
+      "key": "S0",
+      "name": "concrete_dark",
+      "hex": "#181821",
+      "rgb": [
+        24,
+        24,
+        33
+      ],
+      "rgb565": "0x18C4",
+      "rgb565_decimal": 6340,
+      "role": "Concrete shadow, ground body"
+    },
+    {
+      "index": 30,
+      "key": "S1",
+      "name": "concrete_mid",
+      "hex": "#31344A",
+      "rgb": [
+        49,
+        52,
+        74
+      ],
+      "rgb565": "0x31A9",
+      "rgb565_decimal": 12713,
+      "role": "Concrete base"
+    },
+    {
+      "index": 31,
+      "key": "S2",
+      "name": "concrete_light",
+      "hex": "#5A597B",
+      "rgb": [
+        90,
+        89,
+        123
+      ],
+      "rgb565": "0x5ACF",
+      "rgb565_decimal": 23247,
+      "role": "Concrete top surface / edge light"
+    },
+    {
+      "index": 32,
+      "key": "P1",
+      "name": "peach_face",
+      "hex": "#F7B27B",
+      "rgb": [
+        247,
+        178,
+        123
+      ],
+      "rgb565": "0xF58F",
+      "rgb565_decimal": 62863,
+      "role": "Squatch warm peach-tan face (v3, from Mark's reference)"
+    },
+    {
+      "index": 33,
+      "key": "V1",
+      "name": "silver",
+      "hex": "#DEDBE7",
+      "rgb": [
+        222,
+        219,
+        231
+      ],
+      "rgb565": "0xDEDC",
+      "rgb565_decimal": 57052,
+      "role": "Headphone silver / cool grey highlight (v3)"
+    }
+  ]
+}
